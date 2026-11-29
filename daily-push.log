@@ -487,3 +487,12 @@ archive within the 30 day window (nothing before 2026-10-30), nothing to prune
 committed: News Flash 2026-11-28
 pushed 1886446 to main. Railway will redeploy in about a minute.
 ======== Sun 29/11/2026  8:41:30.18 ========
+could not fetch the remote, continuing with the local state
+fatal: unable to access 'https://github.com/gerdschenkel/bgad-newsflash.git/': Could not resolve host: github.com
+publish failed: push rejected
+fatal: unable to access 'https://github.com/gerdschenkel/bgad-newsflash.git/': Could not resolve host: github.com
+removed  public\assets\covers\2026-10-30.png  161 KB
+removed  public\issues\2026-10-30.html  20 KB
+2 files, freed 181 KB, keeping 30 days from 2026-10-31
+committed: News Flash 2026-11-29
+======== Mon 30/11/2026 10:50:41.16 ========
