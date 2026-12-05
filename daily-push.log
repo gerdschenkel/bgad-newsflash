@@ -685,3 +685,8 @@ removed  public\issues\2026-11-05.html  21 KB
 committed: News Flash 2026-12-05
 pushed c3594ef to main. Railway will redeploy in about a minute.
 ======== Sat 05/12/2026 11:00:01.98 ========
+publish failed: push rejected
+fatal: unable to access 'https://github.com/gerdschenkel/bgad-newsflash.git/': Failed to connect to github.com:443 after 21110 ms: Could not connect to server
+archive within the 30 day window (nothing before 2026-11-06), nothing to prune
+committed: News Flash 2026-12-05
+======== Sat 05/12/2026 12:05:42.10 ========
