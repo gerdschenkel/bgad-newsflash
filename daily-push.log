@@ -690,3 +690,10 @@ fatal: unable to access 'https://github.com/gerdschenkel/bgad-newsflash.git/': F
 archive within the 30 day window (nothing before 2026-11-06), nothing to prune
 committed: News Flash 2026-12-05
 ======== Sat 05/12/2026 12:05:42.10 ========
+could not fetch the remote, continuing with the local state
+fatal: unable to access 'https://github.com/gerdschenkel/bgad-newsflash.git/': Could not resolve host: github.com
+publish failed: push rejected
+fatal: unable to access 'https://github.com/gerdschenkel/bgad-newsflash.git/': Could not resolve host: github.com
+archive within the 30 day window (nothing before 2026-11-06), nothing to prune
+committed: News Flash 2026-12-05
+======== Sat 05/12/2026 17:01:49.49 ========
