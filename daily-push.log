@@ -719,3 +719,14 @@ archive within the 30 day window (nothing before 2026-11-07), nothing to prune
 committed: News Flash 2026-12-06
 pushed 5d04e33 to main. Railway will redeploy in about a minute.
 ======== Mon 07/12/2026  9:39:46.89 ========
+removed  public\assets\covers\2026-11-07.png  167 KB
+removed  public\issues\2026-11-07.html  22 KB
+2 files, freed 189 KB, keeping 30 days from 2026-11-08
+committed: News Flash 2026-12-07
+pushed f5b3e24 to main. Railway will redeploy in about a minute.
+======== Mon 07/12/2026 10:34:36.13 ========
+publish failed: git add -A
+warning: in the working copy of 'daily-push.log', CRLF will be replaced by LF the next time Git touches it
+fatal: unable to write loose object file: No space left on device
+archive within the 30 day window (nothing before 2026-11-08), nothing to prune
+======== Mon 07/12/2026 10:39:47.13 ========
