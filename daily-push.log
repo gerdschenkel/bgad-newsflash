@@ -705,3 +705,9 @@ archive within the 30 day window (nothing before 2026-11-06), nothing to prune
 committed: News Flash 2026-12-05
 pushed bca5382 to main. Railway will redeploy in about a minute.
 ======== Sun 06/12/2026 12:58:37.04 ========
+removed  public\assets\covers\2026-11-06.png  161 KB
+removed  public\issues\2026-11-06.html  20 KB
+2 files, freed 181 KB, keeping 30 days from 2026-11-07
+committed: News Flash 2026-12-06
+pushed ca5df52 to main. Railway will redeploy in about a minute.
+======== Sun 06/12/2026 13:23:07.79 ========
