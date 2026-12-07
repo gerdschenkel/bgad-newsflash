@@ -768,3 +768,17 @@ archive within the 30 day window (nothing before 2026-11-08), nothing to prune
 committed: News Flash 2026-12-07
 pushed cac9491 to main. Railway will redeploy in about a minute.
 ======== Mon 07/12/2026 14:58:36.11 ========
+archive within the 30 day window (nothing before 2026-11-08), nothing to prune
+committed: News Flash 2026-12-07
+pushed a8158d8 to main. Railway will redeploy in about a minute.
+======== Mon 07/12/2026 15:23:07.82 ========
+publish failed: git add -A
+warning: in the working copy of 'daily-push.log', CRLF will be replaced by LF the next time Git touches it
+fatal: unable to write loose object file: No space left on device
+archive within the 30 day window (nothing before 2026-11-08), nothing to prune
+======== Mon 07/12/2026 15:39:47.09 ========
+publish failed: git add -A
+warning: in the working copy of 'daily-push.log', CRLF will be replaced by LF the next time Git touches it
+fatal: unable to write loose object file: No space left on device
+archive within the 30 day window (nothing before 2026-11-08), nothing to prune
+======== Mon 07/12/2026 15:58:36.09 ========
