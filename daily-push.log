@@ -819,3 +819,7 @@ removed  public\issues\2026-11-08.html  18 KB
 2 files, freed 179 KB, keeping 30 days from 2026-11-09
 committed: News Flash 2026-12-08
 ======== Tue 08/12/2026 11:00:29.07 ========
+archive within the 30 day window (nothing before 2026-11-09), nothing to prune
+committed: News Flash 2026-12-08
+pushed e6b7df8 to main. Railway will redeploy in about a minute.
+======== Tue 08/12/2026 13:47:42.72 ========
