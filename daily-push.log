@@ -848,3 +848,11 @@ archive within the 30 day window (nothing before 2026-11-10), nothing to prune
 committed: News Flash 2026-12-09
 pushed 28ac7f7 to main. Railway will redeploy in about a minute.
 ======== Wed 09/12/2026 10:00:29.62 ========
+publish failed: push rejected
+error: RPC failed; HTTP 408 curl 22 The requested URL returned error: 408
+send-pack: unexpected disconnect while reading sideband packet
+fatal: the remote end hung up unexpectedly
+Everything up-to-date
+archive within the 30 day window (nothing before 2026-11-10), nothing to prune
+committed: News Flash 2026-12-09
+======== Wed 09/12/2026 10:33:25.62 ========
