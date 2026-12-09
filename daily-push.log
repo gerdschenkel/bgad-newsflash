@@ -860,3 +860,10 @@ archive within the 30 day window (nothing before 2026-11-10), nothing to prune
 committed: News Flash 2026-12-09
 pushed c97f8df to main. Railway will redeploy in about a minute.
 ======== Wed 09/12/2026 11:25:53.46 ========
+could not fetch the remote, continuing with the local state
+fatal: unable to access 'https://github.com/gerdschenkel/bgad-newsflash.git/': Could not resolve host: github.com
+publish failed: push rejected
+fatal: unable to access 'https://github.com/gerdschenkel/bgad-newsflash.git/': Could not resolve host: github.com
+archive within the 30 day window (nothing before 2026-11-10), nothing to prune
+committed: News Flash 2026-12-09
+======== Wed 09/12/2026 11:33:25.59 ========
