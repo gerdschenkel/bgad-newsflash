@@ -897,3 +897,7 @@ removed  public\issues\2026-11-10.html  19 KB
 committed: News Flash 2026-12-10
 pushed 722958d to main. Railway will redeploy in about a minute.
 ======== Thu 10/12/2026  9:00:02.03 ========
+archive within the 30 day window (nothing before 2026-11-11), nothing to prune
+committed: News Flash 2026-12-10
+pushed ff04cb1 to main. Railway will redeploy in about a minute.
+======== Fri 11/12/2026 10:16:08.15 ========
