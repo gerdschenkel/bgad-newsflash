@@ -910,3 +910,10 @@ removed  public\issues\2026-11-11.html  20 KB
 2 files, freed 186 KB, keeping 30 days from 2026-11-12
 committed: News Flash 2026-12-11
 ======== Fri 11/12/2026 11:34:58.76 ========
+could not fetch the remote, continuing with the local state
+fatal: unable to access 'https://github.com/gerdschenkel/bgad-newsflash.git/': Could not resolve host: github.com
+publish failed: push rejected
+fatal: unable to access 'https://github.com/gerdschenkel/bgad-newsflash.git/': Could not resolve host: github.com
+archive within the 30 day window (nothing before 2026-11-12), nothing to prune
+committed: News Flash 2026-12-11
+======== Fri 11/12/2026 12:00:02.06 ========
