@@ -933,3 +933,7 @@ removed  public\issues\2026-11-13.html  22 KB
 4 files, freed 376 KB, keeping 30 days from 2026-11-14
 committed: News Flash 2026-12-13
 ======== Sun 13/12/2026 16:06:36.37 ========
+archive within the 30 day window (nothing before 2026-11-14), nothing to prune
+committed: News Flash 2026-12-13
+pushed f4a25b7 to main. Railway will redeploy in about a minute.
+======== Sun 13/12/2026 16:16:08.51 ========
