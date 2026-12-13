@@ -917,3 +917,8 @@ fatal: unable to access 'https://github.com/gerdschenkel/bgad-newsflash.git/': C
 archive within the 30 day window (nothing before 2026-11-12), nothing to prune
 committed: News Flash 2026-12-11
 ======== Fri 11/12/2026 12:00:02.06 ========
+publish failed: push rejected
+
+archive within the 30 day window (nothing before 2026-11-12), nothing to prune
+committed: News Flash 2026-12-11
+======== Sun 13/12/2026 11:42:58.98 ========
