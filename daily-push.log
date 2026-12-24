@@ -1439,3 +1439,9 @@ archive within the 30 day window (nothing before 2026-11-25), nothing to prune
 committed: News Flash 2026-12-24
 pushed 022c28c to main. Railway will redeploy in about a minute.
 ======== Fri 25/12/2026  0:17:19.45 ========
+removed  public\assets\covers\2026-11-25.png  167 KB
+removed  public\issues\2026-11-25.html  19 KB
+2 files, freed 186 KB, keeping 30 days from 2026-11-26
+committed: News Flash 2026-12-25
+pushed 9d16354 to main. Railway will redeploy in about a minute.
+======== Fri 25/12/2026  1:17:19.44 ========
