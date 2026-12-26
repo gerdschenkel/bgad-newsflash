@@ -1485,3 +1485,13 @@ archive within the 30 day window (nothing before 2026-11-26), nothing to prune
 committed: News Flash 2026-12-25
 pushed a866747 to main. Railway will redeploy in about a minute.
 ======== Sat 26/12/2026 13:12:36.20 ========
+publish failed: push rejected
+error: RPC failed; curl 7 Failed to connect to github.com:443 after 54 ms: Could not connect to server
+send-pack: unexpected disconnect while reading sideband packet
+fatal: the remote end hung up unexpectedly
+Everything up-to-date
+removed  public\assets\covers\2026-11-26.png  167 KB
+removed  public\issues\2026-11-26.html  19 KB
+2 files, freed 186 KB, keeping 30 days from 2026-11-27
+committed: News Flash 2026-12-26
+======== Sat 26/12/2026 13:18:15.95 ========
